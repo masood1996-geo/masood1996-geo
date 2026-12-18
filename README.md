@@ -134,6 +134,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 </td>
 <td valign="top" width="33%">
@@ -145,6 +146,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-000000?style=flat-square&logo=swagger&logoColor=85EA2D)
 ![WebSockets](https://img.shields.io/badge/WebSockets-475569?style=flat-square)
+![SSE](https://img.shields.io/badge/SSE-0EA5E9?style=flat-square)
 ![Zod](https://img.shields.io/badge/Zod-408AFF?style=flat-square&logo=zod&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
 
@@ -180,6 +182,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 <td valign="top" width="33%">
 
 ### 🗄️ Data & Storage
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 
@@ -192,6 +195,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflarepages&logoColor=white)
 ![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-4285F4?style=flat-square&logo=chromewebstore&logoColor=white)
 
 </td>
@@ -220,7 +224,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </tr>
 </table>
 
-🗣️ **Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (A2)
+🗣️ **Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (B1)
 
 ---
 
