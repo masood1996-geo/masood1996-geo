@@ -37,6 +37,8 @@ portfolio:  https://www.arbeit.fit | https://mavenwebcraft.com
 I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into sleek, resilient, and automated production platforms.
 
 - 💼 **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
+- 🛰️ **Built [OmniWatch](https://omniwatch.masoodsultan.com/)**: Live provenance-tracked OSINT & situational awareness dashboard labeling every signal with provider, license, fetch class, and confidence.
+- 🤝 **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
 - 🌋 **Built [TerraMind Core](https://github.com/masood1996-geo/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
 - 🏠 **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: AI apartment hunting bot scraping 50+ portals with 24/7 Telegram alerts.
 - 🕷️ **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: Self-learning, self-healing AI web scraper with Open WebUI integration.
@@ -55,6 +57,18 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 > - **Evidence-Bound Matching**: Provider-agnostic LLM routing (OpenRouter & any OpenAI-compatible API) scores candidate suitability strictly against verified profile facts.
 > - **Multi-Source Discovery**: Integrated with `ai-scraper` to search 50+ company portals and job boards automatically.
 > - **Open WebUI Ready**: Exposes full CLI and native Open WebUI tool extensions (`open_webui_tool.py`) for custom AI agent integration.
+
+### 🛰️ [OmniWatch](https://omniwatch.masoodsultan.com/) | Live Dashboard
+> **Provenance-Tracked OSINT & Situational Awareness Platform**
+> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamps, source URL, and confidence score—with no fabricated data.
+> - **Multi-Domain Coverage**: 49 configured sources across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
+> - **Live Streaming & Transparency**: Real-time SSE updates, default `LIVE/DELAYED ONLY` filtering, severity/window/source filters, `LOCATE` signal search, critical alerts ticker, and a J.A.R.V.I.S AI Terminal—plus explicit disclosure when optional upstream feeds are unconfigured or failing.
+
+### 🤝 [Brother in Need](https://brotherinneed.masoodsultan.com/) | Web Live · Android Play Store Approval Pending
+> **Quiet, Pseudonymous 1-to-1 Peer Conversation Platform (Adults 18+)**
+> - **Private by Design**: Email/password sign-in keeps email private while peers see `@Pseudonym`. Focused 30-minute text conversations run over encrypted WebSockets (`WSS`) and are not archived in the application database—no feeds, algorithms, transcripts, ads, or AI training on conversations.
+> - **Intent-Based Pairing**: Enter topic rooms in Town Square and choose `talk`, `listen`, or `mutual` intent to match with someone looking for the same conversation type.
+> - **Safety, Access & Care**: One-click reporting, instant blocking, self-service account deletion, built-in accessibility controls, and a region-filtered crisis directory. Web app is live; Android app is pending Google Play Store approval.
 
 ### 🌋 [TerraMind Core](https://github.com/masood1996-geo/terramind-core) | [🤗 Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
 > **Real-Time Global Disaster & Risk Intelligence Platform**

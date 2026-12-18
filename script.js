@@ -256,11 +256,11 @@
         },
         projects: {
             title: 'Projects - Masood Sultan',
-            description: 'Selected work: Arbeit.fit, TerraMind Core, AI Scraper Prime, and OpenHouse Bot Prime: evidence-driven geoscience and AI systems.'
+            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, TerraMind Core, AI Scraper Prime, and OpenHouse Bot Prime: live web apps, provenance-tracked OSINT, and evidence-driven AI systems.'
         },
         web: {
             title: 'Web Projects - Masood Sultan',
-            description: 'Client websites by Maven Webcraft: Café Zwei Freunde, Kindly Berlin, Barista Portfolio, Shareekat-ul-Hussain, and the Masood Sultan Blog.'
+            description: 'Client websites by Maven Webcraft: Café Zwei Freunde, Barista Portfolio, Shareekat-ul-Hussain, and the Masood Sultan Blog.'
         },
         research: {
             title: 'Research - Masood Sultan',
