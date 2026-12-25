@@ -98,14 +98,14 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 ## Featured Repositories
 
 <p align="center">
-  <a href="https://github.com/masood1996-geo/terramind-core">
-    <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=masood1996-geo&repo=terramind-core&theme=tokyonight&hide_border=true&border_radius=10" />
+  <a href="https://github.com/masood1996-geo/OmniWatch">
+    <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=masood1996-geo&repo=OmniWatch&theme=tokyonight&hide_border=true&border_radius=10" alt="OmniWatch" />
   </a>
   <a href="https://github.com/masood1996-geo/openhouse-bot-prime">
-    <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=masood1996-geo&repo=openhouse-bot-prime&theme=tokyonight&hide_border=true&border_radius=10" />
+    <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=masood1996-geo&repo=openhouse-bot-prime&theme=tokyonight&hide_border=true&border_radius=10" alt="openhouse-bot-prime" />
   </a>
-  <a href="https://github.com/masood1996-geo/ai-scraper-prime">
-    <img align="center" src="https://github-readme-stats.shion.dev/api/pin/?username=masood1996-geo&repo=ai-scraper-prime&theme=tokyonight&hide_border=true&border_radius=10" />
+  <a href="https://github.com/masood1996-geo/kiea-diagnostic">
+    <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=masood1996-geo&repo=kiea-diagnostic&theme=tokyonight&hide_border=true&border_radius=10" alt="kiea-diagnostic" />
   </a>
 </p>
 
@@ -221,15 +221,15 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </tr>
 </table>
 
- **Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (B1)
+**Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (B1)
 
 ---
 
 ## GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=masood1996-geo&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=masood1996-geo&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=masood1996-geo&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=masood1996-geo&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Languages" />
 </p>
 
 <p align="center">
