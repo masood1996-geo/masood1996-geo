@@ -31,7 +31,8 @@ role:       Geoscientist & AI / Automation Engineer
 education:  MSc Global Change Geography - Humboldt University of Berlin (Grade: 2.14)
 focus:      Earth Sciences, AI Systems, Automation, Geospatial Engineering
 location:   Berlin, Germany
-portfolio:  https://www.arbeit.fit | https://mavenwebcraft.com
+portfolio:  https://masoodsultan.com | https://www.arbeit.fit | https://mavenwebcraft.com
+mail:       info@masoodsultan.com
 ```
 
 I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into reliable automated data and web systems.
