@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Geoscientist+%7C+AI+%26+Automation+Developer;Creator+of+Arbeit.fit+(AI+Job+Hunter);Berlin%2C+Germany+%7C+MSc+Global+Change+Geography" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=740&height=115&lines=Geoscientist+%7C+AI+%26+Automation+Developer;Creator+of+Arbeit.fit+(AI+Job+Hunter);Berlin%2C+Germany+%7C+MSc+Global+Change+Geography" alt="Typing SVG" />
 </p>
 
 ---
