@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hey there, I'm <strong>Masood Sultan</strong>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/> Hi, I'm <strong>Masood Sultan</strong>
 </h1>
 
 <p align="center">
@@ -18,84 +18,84 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=%F0%9F%8C%8D+Geoscientist+%7C+AI+%26+Automation+Developer;%F0%9F%A4%96+Creator+of+Arbeit.fit+(AI+Job+Hunter);%F0%9F%93%8D+Berlin%2C+Germany+%7C+MSc+Global+Change+Geography" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Geoscientist+%7C+AI+%26+Automation+Developer;Creator+of+Arbeit.fit+(AI+Job+Hunter);Berlin%2C+Germany+%7C+MSc+Global+Change+Geography" alt="Typing SVG" />
 </p>
 
 ---
 
-## 🧬 About Me
+## About Me
 
 ```yaml
 name:       Masood Sultan
 role:       Geoscientist & AI / Automation Engineer
 education:  MSc Global Change Geography - Humboldt University of Berlin (Grade: 2.14)
-focus:      Earth Sciences × AI Systems × Autonomous Agents × GeoSpatial Intelligence
-location:   Berlin, Germany 🇩🇪
+focus:      Earth Sciences, AI Systems, Automation, Geospatial Engineering
+location:   Berlin, Germany
 portfolio:  https://www.arbeit.fit | https://mavenwebcraft.com
 ```
 
-I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into sleek, resilient, and automated production platforms.
+I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into reliable automated data and web systems.
 
-- 💼 **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
-- 🛰️ **Built [OmniWatch](https://omniwatch.masoodsultan.com/)**: Live provenance-tracked OSINT & situational awareness dashboard labeling every signal with provider, license, fetch class, and confidence.
-- 🤝 **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
-- 🌋 **Built [TerraMind Core](https://github.com/masood1996-geo/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
-- 🏠 **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: AI apartment hunting bot scraping 50+ portals with 24/7 Telegram alerts.
-- 🕷️ **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: Self-learning, self-healing AI web scraper with Open WebUI integration.
-- 💧 **Developed the KIEA Framework**: Adaptive water governance diagnostic framework & engine for climate change adaptation.
-- 🌐 Founder & Lead Engineer at **[Maven Webcraft](https://mavenwebcraft.com)** (Agency digital solutions).
-- 🎓 **MSc** in Global Change Geography from **Humboldt University of Berlin** (Grade 2.14, 2026).
-- 🎓 **BSc** in Geophysics from **Bahria University Karachi** (CGPA 3.55/4.00).
+- **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
+- **Built [OmniWatch](https://omniwatch.masoodsultan.com/)**: Live provenance-tracked OSINT & situational awareness dashboard labeling every signal with provider, license, fetch class, and confidence.
+- **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
+- **Built [TerraMind Core](https://github.com/masood1996-geo/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
+- **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: AI apartment hunting bot scraping 50+ portals with 24/7 Telegram alerts.
+- **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: AI-assisted web scraper with failure recovery and domain memory with Open WebUI integration.
+- **Developed the KIEA Framework**: Adaptive water governance diagnostic framework & engine for climate change adaptation.
+- Founder & Lead Engineer at **[Maven Webcraft](https://mavenwebcraft.com)** (Agency digital solutions).
+- **MSc** in Global Change Geography from **Humboldt University of Berlin** (Grade 2.14, 2026).
+- **BSc** in Geophysics from **Bahria University Karachi** (CGPA 3.55/4.00).
 
 ---
 
-## 🚀 Flagship Projects
+## Flagship Projects
 
-### 💼 [Arbeit.fit: Find work that fits](https://www.arbeit.fit) | `ai-job-hunter` (private repository)
+### [Arbeit.fit: Find work that fits](https://www.arbeit.fit) | `ai-job-hunter` (private repository)
 > **Private AI-Assisted CV Analysis & Evidence-Bound Job Matching Platform**
 > - **Privacy-First Parsing**: Local SHA-256 digest calculation and automatic PII masking (names, emails, phone numbers, addresses replaced prior to LLM processing).
 > - **Evidence-Bound Matching**: Provider-agnostic LLM routing (OpenRouter & any OpenAI-compatible API) scores candidate suitability strictly against verified profile facts.
 > - **Multi-Source Discovery**: Integrated with `ai-scraper` to search 50+ company portals and job boards automatically.
 > - **Open WebUI Ready**: Exposes full CLI and native Open WebUI tool extensions (`open_webui_tool.py`) for custom AI agent integration.
 
-### 🛰️ [OmniWatch](https://omniwatch.masoodsultan.com/) | Live Dashboard
+### [OmniWatch](https://omniwatch.masoodsultan.com/) | Live Dashboard
 > **Provenance-Tracked OSINT & Situational Awareness Platform**
-> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamps, source URL, and confidence score—with no fabricated data.
+> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamps, source URL, and confidence score - with no fabricated data.
 > - **Multi-Domain Coverage**: 49 configured sources across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
-> - **Live Streaming & Transparency**: Real-time SSE updates, default `LIVE/DELAYED ONLY` filtering, severity/window/source filters, `LOCATE` signal search, critical alerts ticker, and a J.A.R.V.I.S AI Terminal—plus explicit disclosure when optional upstream feeds are unconfigured or failing.
+> - **Live Streaming & Transparency**: Real-time SSE updates, default `LIVE/DELAYED ONLY` filtering, severity/window/source filters, `LOCATE` signal search, critical alerts ticker, and a J.A.R.V.I.S AI Terminal - plus explicit disclosure when optional upstream feeds are unconfigured or failing.
 
-### 🤝 [Brother in Need](https://brotherinneed.masoodsultan.com/) | Web Live · Android Play Store Approval Pending
+### [Brother in Need](https://brotherinneed.masoodsultan.com/) | Web Live · Android Play Store Approval Pending
 > **Quiet, Pseudonymous 1-to-1 Peer Conversation Platform (Adults 18+)**
-> - **Private by Design**: Email/password sign-in keeps email private while peers see `@Pseudonym`. Focused 30-minute text conversations run over encrypted WebSockets (`WSS`) and are not archived in the application database—no feeds, algorithms, transcripts, ads, or AI training on conversations.
+> - **Private by Design**: Email/password sign-in keeps email private while peers see `@Pseudonym`. Focused 30-minute text conversations run over encrypted WebSockets (`WSS`) and are not archived in the application database - no feeds, algorithms, transcripts, ads, or AI training on conversations.
 > - **Intent-Based Pairing**: Enter topic rooms in Town Square and choose `talk`, `listen`, or `mutual` intent to match with someone looking for the same conversation type.
 > - **Safety, Access & Care**: One-click reporting, instant blocking, self-service account deletion, built-in accessibility controls, and a region-filtered crisis directory. Web app is live; Android app is pending Google Play Store approval.
 
-### 🌋 [TerraMind Core](https://github.com/masood1996-geo/terramind-core) | [🤗 Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
+### [TerraMind Core](https://github.com/masood1996-geo/terramind-core) | [Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
 > **Real-Time Global Disaster & Risk Intelligence Platform**
 > - Fuses **USGS Earthquakes**, **NASA EONET Wildfires**, **NOAA Weather Alerts**, **NASA FIRMS Satellite Fire Detection**, **GDACS Alerts**, and **GlobalBuildingAtlas** exposure into a single unified Express/TypeScript API and interactive map dashboard.
 > - Features an embedded AI-powered GeoScience assistant for automated natural disaster hazard analysis.
 
-### 🏠 [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime) | [🤗 Live Demo](https://huggingface.co/spaces/masood1996/openhouse-bot)
+### [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime) | [Live Demo](https://huggingface.co/spaces/masood1996/openhouse-bot)
 > **AI-Powered Global Apartment Hunter with Telegram Integration**
 > - Scrapes over 50 real estate platforms globally, filters apartment listings using customizable LLM criteria, and delivers real-time Telegram alerts 24/7.
-> - Security-hardened Telegram bot handler with automated deduplication and budget/location validation.
+> - Authenticated Telegram bot handler with automated deduplication and budget/location validation.
 
-### 🕷️ [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)
-> **Self-Learning AI Web Scraper with Codified Self-Healing**
-> - Headless Chrome + LLM extraction pipeline with 10+ failure scenario self-healing routines.
-> - Features a 7-step command safety validation pipeline, auto-evolving prompt memory, and Open WebUI GUI tool bindings.
+### [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)
+> **AI-Assisted Web Scraper with Failure Recovery**
+> - Headless Chrome + LLM extraction pipeline with structured retry and failure-recovery routines.
+> - Features a 7-step command safety validation pipeline, domain-scoped prompt refinement, and Open WebUI GUI tool bindings.
 
-### 💧 [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic)
+### [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic)
 > **Evidence-First Diagnostic Engine for Climate Adaptation & Water Governance**
 > - Operationalizes the Conditional Enabling Framework (KIEA: Knowledge, Institutional, Equity, Adaptive performance) developed in Master's research at Humboldt University of Berlin.
 
-### 🕸️ [Maven Webcraft Agency](https://mavenwebcraft.com)
+### [Maven Webcraft Agency](https://mavenwebcraft.com)
 > **Modern Web Development & Agency Digital Platform**
 > - Next.js agency site supporting client onboarding, Appwrite TablesDB lead capture, and search engine optimization across EU, US, and Asian markets.
 
 ---
 
-## 📌 Featured Repositories
+## Featured Repositories
 
 <p align="center">
   <a href="https://github.com/masood1996-geo/terramind-core">
@@ -111,13 +111,13 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 
 ---
 
-## 🛠️ Tech Stack & Expertise
+## Tech Stack & Expertise
 
 <table>
 <tr>
 <td valign="top" width="33%">
 
-### 💻 Languages
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -129,7 +129,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### 🎨 Frontend & UI
+### Frontend & UI
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-9135FF?style=flat-square&logo=vite&logoColor=white)
@@ -139,7 +139,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### ⚙️ Backend & APIs
+### Backend & APIs
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -155,7 +155,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 <tr>
 <td valign="top" width="33%">
 
-### 🧠 LLM Providers & APIs
+### LLM Providers & APIs
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-0F172A?style=flat-square&logo=openrouter&logoColor=94A3B8)
 ![OpenAI](https://img.shields.io/badge/OpenAI-10A37F?style=flat-square)
 ![Anthropic Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=flat-square&logo=claude&logoColor=white)
@@ -169,10 +169,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### 🤖 Agentic AI Tooling
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
-![Antigravity](https://img.shields.io/badge/Google_Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+### Local LLM & Tooling
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Open WebUI](https://img.shields.io/badge/Open_WebUI-00C7B7?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
@@ -181,7 +178,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### 🗄️ Data & Storage
+### Data & Storage
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
@@ -191,7 +188,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 <tr>
 <td valign="top" width="33%">
 
-### ☁️ DevOps & Deployment
+### DevOps & Deployment
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
@@ -201,7 +198,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### 🕷️ Scraping & Automation
+### Scraping & Automation
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![Headless Chrome](https://img.shields.io/badge/Chrome_Headless-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
@@ -211,7 +208,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </td>
 <td valign="top" width="33%">
 
-### 🌍 Geoscience & GIS
+### Geoscience & GIS
 ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat-square&logo=arcgis&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
 ![MapLibre](https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white)
@@ -224,11 +221,11 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 </tr>
 </table>
 
-🗣️ **Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (B1)
+ **Spoken Languages:** English (C1) · Urdu (C1) · Hindi (B1) · German (B1)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.shion.dev/api?username=masood1996-geo&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true&count_private=true" />
@@ -241,25 +238,25 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 
 ---
 
-## 🎓 Education & Research
+## Education & Research
 
 | Degree | Field | Institution | Year | Details |
 |--------|-------|-------------|------|---------|
-| 🎓 **MSc** | Global Change Geography | Humboldt University of Berlin 🇩🇪 | 2019-2026 | Grade: **2.14** *(Completed)* |
-| 🎓 **BSc** | Geophysics | Bahria University Karachi 🇵🇰 | 2014-2018 | CGPA: **3.55 / 4.00** *(Completed)* |
+| **MSc** | Global Change Geography | Humboldt University of Berlin  | 2019-2026 | Grade: **2.14** *(Completed)* |
+| **BSc** | Geophysics | Bahria University Karachi  | 2014-2018 | CGPA: **3.55 / 4.00** *(Completed)* |
 
-### 📄 Peer-Reviewed Research
-- 🗺️ **3D Geomodelling Case Study**: *A case study of 3D geomodelling of Frontier Formation Second Wall Creek Sand, Teapot Dome, Wyoming, USA*. Published in the **Journal of Applied Geophysics**. [DOI: 10.1016/j.jappgeo.2020.104114](https://doi.org/10.1016/j.jappgeo.2020.104114)
-- 💧 **Rebound Effect in Water Resources**: Water supply & demand dynamics in developed economies *(In Progress)*
+### Peer-Reviewed Research
+- **3D Geomodelling Case Study**: *A case study of 3D geomodelling of Frontier Formation Second Wall Creek Sand, Teapot Dome, Wyoming, USA*. Published in the **Journal of Applied Geophysics**. [DOI: 10.1016/j.jappgeo.2020.104114](https://doi.org/10.1016/j.jappgeo.2020.104114)
+- **Rebound Effect in Water Resources**: Water supply & demand dynamics in developed economies *(In Progress)*
 
-### 📖 Master's Thesis: The KIEA Framework for Adaptive Water Governance
+### Master's Thesis: The KIEA Framework for Adaptive Water Governance
 **Title:** *A Critical Review of Participatory Approaches in Water Management for Climate Change Adaptation*
 
 Developed the **Conditional Enabling Framework (KIEA)** to diagnose participatory water governance under climate stress:
-1. 🧠 **Knowledge Performance (K):** Integration and accessibility of scientific & local evidence for time-sensitive decision-making.
-2. 🏛️ **Institutional Performance (I):** Ensuring participatory outputs translate into legally binding decisions.
-3. ⚖️ **Equity Performance (E):** Procedural safeguards protecting marginalized groups from elite capture.
-4. 🔄 **Adaptive Performance (A):** Continuous rule revision and monitoring as climatic baselines shift.
+1. **Knowledge Performance (K):** Integration and accessibility of scientific & local evidence for time-sensitive decision-making.
+2. **Institutional Performance (I):** Ensuring participatory outputs translate into legally binding decisions.
+3. **Equity Performance (E):** Procedural safeguards protecting marginalized groups from elite capture.
+4. **Adaptive Performance (A):** Continuous rule revision and monitoring as climatic baselines shift.
 
 <p align="center">
   <img src="assets/thesis_fig_p53_1.jpeg" alt="KIEA Weakest Link Logic" width="60%">
@@ -268,27 +265,27 @@ Developed the **Conditional Enabling Framework (KIEA)** to diagnose participator
 
 ---
 
-## 🏅 Awards & Achievements
+## Awards & Achievements
 
-- 🥉 **3rd Runner-up**: Imperial Barrel Awards, Asia Pacific Region (AAPG)
-- 🏆 **Rector Honor Award**: Bahria University Karachi (2014-2018)
-- ⚓ **Behr-e-Paima Survey Vessel Boarding**: Pakistan Navy (2015)
-- 🎖️ **Multiple Academic Merit Scholarships**
+- **3rd Runner-up**: Imperial Barrel Awards, Asia Pacific Region (AAPG)
+- **Rector Honor Award**: Bahria University Karachi (2014-2018)
+- **Behr-e-Paima Survey Vessel Boarding**: Pakistan Navy (2015)
+- **Multiple Academic Merit Scholarships**
 
 ---
 
-## 🤝 Professional Memberships
+## Professional Memberships
 
 | Organization | Role |
 |--------------|------|
-| Pakistan Association of Petroleum Geoscientist (PAPG) | 🎓 Student Vice President (2017-2018) |
-| American Association of Petroleum Geologist (AAPG) | 📋 Student Member |
-| Society of Exploration Geophysicist (SEG) | 💰 Student Treasurer (2016-2018) |
-| HOPE (Help Of Patients In Exigency By Students) | 🌟 Ambassador |
+| Pakistan Association of Petroleum Geoscientist (PAPG) | Student Vice President (2017-2018) |
+| American Association of Petroleum Geologist (AAPG) | Student Member |
+| Society of Exploration Geophysicist (SEG) | Student Treasurer (2016-2018) |
+| HOPE (Help Of Patients In Exigency By Students) | Ambassador |
 
 ---
 
-## 📈 Activity Graph
+## Activity Graph
 
 [![Activity Graph](https://ghchart.rshah.org/38BDF8/masood1996-geo)](https://github.com/masood1996-geo)
 
@@ -299,5 +296,5 @@ Developed the **Conditional Enabling Framework (KIEA)** to diagnose participator
 </p>
 
 <p align="center">
-  <em>🌍 Bridging Earth Sciences and AI, one commit at a time.</em>
+  <em> Earth Sciences, Geospatial Engineering, and AI Systems.</em>
 </p>
