@@ -9,6 +9,7 @@ This portfolio presents selected projects, publications, research, and consultin
 - [Portfolio home](https://masoodsultan.com/): projects, publications, academic CV, and contact
 - [OmniWatch](https://omniwatch.masoodsultan.com/): provenance-tracked OSINT and situational awareness dashboard
 - [Brother in Need](https://brotherinneed.masoodsultan.com/): quiet, pseudonymous 1-to-1 peer conversation platform (web live; Android Play Store approval pending)
+- [KP-Trainer](https://kp.masoodsultan.com/): free, ad-free, privacy-first trainer for Germany's medical licensing exam (Kenntnisprüfung, § 37 ÄApprO) with opt-in dual-model AI review ([technical write-up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep))
 - [Blog](https://blog.masoodsultan.com/): research briefs and analysis on AI, geoscience, GIS, and computing
 - [Maven Webcraft](https://mavenwebcraft.com/): web design and AI-search studio for small businesses
 

@@ -256,7 +256,7 @@
         },
         projects: {
             title: 'Projects - Masood Sultan',
-            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, TerraMind Core, AI Scraper Prime, and OpenHouse Bot Prime: live web apps, provenance-tracked OSINT, and evidence-driven AI systems.'
+            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, KP-Trainer, TerraMind Core, AI Scraper Prime, and OpenHouse Bot Prime: live web apps, provenance-tracked OSINT, and evidence-driven AI systems.'
         },
         web: {
             title: 'Web Projects - Masood Sultan',
