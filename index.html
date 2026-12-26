@@ -242,53 +242,75 @@
                     <a href="/contact" class="btn-cv">Discuss research collaboration →</a>
                 </div>
 
-                <!-- Arbeit.fit -->
-                <article class="project-card" id="project-jobhunter">
+                <!-- KP-Trainer -->
+                <article class="project-card" id="project-kptrainer">
                     <div class="project-header">
                         <span class="project-num">01</span>
                         <div class="project-tags">
-                            <span>Python</span><span>Appwrite</span><span>Managed AI</span><span>Privacy</span><span>Job Search</span><span>Arbeit.fit</span>
+                            <span>Vanilla JS</span><span>Open Education</span><span>Privacy-First</span><span>GDPR Opt-In</span><span>OpenRouter AI</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-info">
+                            <h2><a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener">KP-Trainer</a></h2>
+                            <p>A free, ad-free, <strong>privacy-first web trainer for Germany's medical licensing exam</strong> (<em>Kenntnisprüfung</em>, § 37 ÄApprO). Ships as <strong>672 KB of raw HTML, CSS, and vanilla JavaScript</strong> with no required account, no paywall, zero analytics, and a strict Content Security Policy. Packs <strong>200 clinical vignette MCQs</strong> across 7 subjects, <strong>30 oral exam modules</strong> (24 patient cases and 6 mixed rounds totaling 240 examiner questions and 1,117 checklist items), <strong>66 searchable notes</strong>, and up to <strong>258 SM-2-style flashcards</strong>, linked to 221 guideline and statute references. All exam content is AI-generated, not physician-reviewed, and strictly for study rather than patient care.</p>
+                            <div class="feature-list">
+                                <div class="feature"><strong>Exam-Faithful Practice</strong><span>10 disjoint 20-question mock exams (90 s/Q), 20-min history and 30-min report timers, plus self-gradeable oral checklists</span></div>
+                                <div class="feature"><strong>Local-First Privacy</strong><span>Progress stays in localStorage with schema-validated JSON backup; optional Google sync reads only the opaque account ID</span></div>
+                                <div class="feature"><strong>Opt-In Dual-Model AI</strong><span>Separate GDPR consent gates DeepSeek + Mistral written review (no user ID or IP sent) and RAM-only ElevenLabs voice transcription</span></div>
+                            </div>
+                            <div class="project-proof-grid" aria-label="KP-Trainer project evidence">
+                                <div class="proof-item"><span>Problem</span><strong>The real Kenntnisprüfung is oral-practical, yet affordable prep tools are mostly flashcard dumps or closed commercial courses.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Built the zero-framework client app, structured exam curriculum, local-first sync engine, GDPR consent gates, and dual-model AI review pipeline.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>Vanilla HTML, CSS, and JS (672 KB raw), localStorage, strict CSP, OpenRouter (DeepSeek, Mistral, ElevenLabs), and MediaRecorder.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>Live free web app at kp.masoodsultan.com, accompanied by a full architecture write-up and public LinkedIn launch notes.</strong></div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener" class="proj-link accent">Open KP-Trainer →</a>
+                                <a href="https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep" target="_blank" rel="noopener" class="proj-link">Read Technical Write-Up →</a>
+                                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/" target="_blank" rel="noopener" class="proj-link">LinkedIn Post →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/kptrainer.jpg?v=20261226-2" alt="KP-Trainer live web app: free trainer for Germany's Kenntnisprüfung" loading="lazy" width="1200" height="750">
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Brother in Need -->
+                <article class="project-card" id="project-brotherinneed">
+                    <div class="project-header">
+                        <span class="project-num">02</span>
+                        <div class="project-tags">
+                            <span>Web &amp; Android</span><span>Play Store Pending</span><span>WebSockets (WSS)</span><span>Privacy</span><span>Accessibility</span>
                         </div>
                     </div>
                     <div class="project-body reverse">
                         <div class="project-info">
-                            <h2><a href="https://www.arbeit.fit" target="_blank" rel="noopener">Arbeit.fit</a></h2>
-                            <p>A live, privacy-conscious <strong>evidence-based job matching platform</strong>. Candidates add a CV, resume, or selected public professional pages; the system keeps source provenance separate, masks personal data before managed AI, builds a reusable profile, and searches a country-aware set of public vacancy sources. Matches are ranked with exact source links rather than opaque recommendations.</p>
+                            <h2><a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener">Brother in Need</a></h2>
+                            <p>A quieter, <strong>pseudonymous one-to-one peer conversation platform</strong> for adults (18+) with <strong>no feeds, no algorithms, and no transcripts</strong>. Users sign in privately with email and password, appear to peers only as @Pseudonym, join topic rooms in Town Square, and pair by intent (talk, listen, or mutual) for focused 30-minute text sessions over encrypted WebSockets (WSS). The web app is live now; the <strong>Android app is pending Google Play Store approval</strong>.</p>
                             <div class="feature-list">
-                                <div class="feature"><strong>Privacy-Aware Profiles</strong><span>PDF, DOCX, text, and selected public sources with PII masking before managed AI</span></div>
-                                <div class="feature"><strong>Country-Aware Search</strong><span>Ten-destination plans combine authorized feeds, public career boards, and available partners</span></div>
-                                <div class="feature"><strong>Evidence-Bound Ranking</strong><span>Exact source links and explicit uncertainty keep every match auditable</span></div>
+                                <div class="feature"><strong>Ephemeral 1-to-1 Chat</strong><span>Focused 30-minute WSS sessions with reconnect grace; live messages are not archived in the database</span></div>
+                                <div class="feature"><strong>Privacy &amp; Safety First</strong><span>Private email auth, one-click reporting, instant blocking, community guidelines, and self-service account deletion</span></div>
+                                <div class="feature"><strong>Accessible &amp; Responsible</strong><span>Text scaling, high contrast, readable spacing, reduce motion, and a region-filtered crisis directory</span></div>
                             </div>
-                            <div class="project-proof-grid" aria-label="Arbeit.fit project evidence">
-                                <div class="proof-item"><span>Problem</span><strong>Manual job search is fragmented across boards with repetitive screening and zero explainability.</strong></div>
-                                <div class="proof-item"><span>Role</span><strong>Designed profile synthesis, source isolation, search orchestration, ranking, authentication, and Appwrite delivery.</strong></div>
-                                <div class="proof-item"><span>Stack</span><strong>Python, Appwrite Functions and Auth, SQLite, managed LLM integrations, HTML, CSS, and JavaScript.</strong></div>
-                                <div class="proof-item"><span>Proof</span><strong>The production product and public documentation are live at Arbeit.fit; the source code is private.</strong></div>
+                            <div class="project-proof-grid" aria-label="Brother in Need project evidence">
+                                <div class="proof-item"><span>Problem</span><strong>Most online support spaces rely on public feeds, engagement algorithms, or permanent chat logs that discourage honest conversation.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Designed and built the web and Android peer-conversation experience, matching flow, safety policies, and accessibility controls.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>Web client, Android app (Play Store review pending), encrypted WebSockets (WSS), and pseudonymous authentication.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>Live web app at brotherinneed.masoodsultan.com with published privacy, safety, accessibility, and crisis-directory pages; Android Play Store approval pending.</strong></div>
                             </div>
                             <div class="project-links">
-                                <a href="https://www.arbeit.fit" target="_blank" rel="noopener" class="proj-link accent">Visit Arbeit.fit →</a>
+                                <a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener" class="proj-link accent">Visit Web App →</a>
+                                <span class="proj-link">Android · Google Play Store approval pending</span>
                             </div>
                         </div>
                         <div class="project-visual">
-                            <a href="https://www.arbeit.fit" target="_blank" rel="noopener" class="site-preview">
-                                <img src="assets/previews/arbeitfit.jpg" alt="Arbeit.fit live website — evidence-based job matching" loading="lazy" width="1200" height="750">
+                            <a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/brotherinneed.jpg" alt="Brother in Need live web app — quiet pseudonymous peer conversations" loading="lazy" width="1200" height="750">
                             </a>
-                            <details class="terminal-collapse">
-                                <summary class="terminal-toggle">View Terminal Output</summary>
-                                <div class="terminal-window" role="img" aria-label="Terminal-style visualization of Arbeit.fit isolating profile evidence, masking personal data, preparing a country-aware search plan, and returning source-linked matches">
-                                    <div class="terminal-bar"><span class="td red"></span><span class="td yellow"></span><span class="td green"></span><span class="term-title">arbeit.fit workflow</span></div>
-                                    <div class="terminal-body">
-                                        <div class="tl"><span class="tp">$</span> <span class="tc">arbeit.fit / profile</span></div>
-                                        <div class="tl dim"><span class="ti">[source]</span> CV and public-profile evidence isolated by provenance</div>
-                                        <div class="tl dim"><span class="ti">[privacy]</span> Personal identifiers masked before managed AI</div>
-                                        <div class="tl accent"><span class="ti">[profile]</span> Reusable professional profile synthesized</div>
-                                        <div class="tl dim"><span class="ti">[plan]</span> Country-aware search prepared across ten destinations</div>
-                                        <div class="tl accent"><span class="ti">[rank]</span> Matches returned with exact source links</div>
-                                        <div class="tl"><span class="ti">[status]</span> Search saved to the verified account</div>
-                                        <div class="tl"><span class="tp">$</span> <span class="cursor-block">█</span></div>
-                                    </div>
-                                </div>
-                            </details>
                         </div>
                     </div>
                 </article>
@@ -296,7 +318,7 @@
                 <!-- OmniWatch -->
                 <article class="project-card" id="project-omniwatch">
                     <div class="project-header">
-                        <span class="project-num">02</span>
+                        <span class="project-num">03</span>
                         <div class="project-tags">
                             <span>Rust</span><span>Axum</span><span>Next.js 16</span><span>OSINT</span><span>MapLibre GL</span><span>SQLite</span><span>AGPL-3.0</span>
                         </div>
@@ -345,123 +367,49 @@
                     </div>
                 </article>
 
-                <!-- Brother in Need -->
-                <article class="project-card" id="project-brotherinneed">
-                    <div class="project-header">
-                        <span class="project-num">03</span>
-                        <div class="project-tags">
-                            <span>Web &amp; Android</span><span>Play Store Pending</span><span>WebSockets (WSS)</span><span>Privacy</span><span>Accessibility</span>
-                        </div>
-                    </div>
-                    <div class="project-body reverse">
-                        <div class="project-info">
-                            <h2><a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener">Brother in Need</a></h2>
-                            <p>A quieter, <strong>pseudonymous one-to-one peer conversation platform</strong> for adults (18+) with <strong>no feeds, no algorithms, and no transcripts</strong>. Users sign in privately with email and password, appear to peers only as @Pseudonym, join topic rooms in Town Square, and pair by intent (talk, listen, or mutual) for focused 30-minute text sessions over encrypted WebSockets (WSS). The web app is live now; the <strong>Android app is pending Google Play Store approval</strong>.</p>
-                            <div class="feature-list">
-                                <div class="feature"><strong>Ephemeral 1-to-1 Chat</strong><span>Focused 30-minute WSS sessions with reconnect grace; live messages are not archived in the database</span></div>
-                                <div class="feature"><strong>Privacy &amp; Safety First</strong><span>Private email auth, one-click reporting, instant blocking, community guidelines, and self-service account deletion</span></div>
-                                <div class="feature"><strong>Accessible &amp; Responsible</strong><span>Text scaling, high contrast, readable spacing, reduce motion, and a region-filtered crisis directory</span></div>
-                            </div>
-                            <div class="project-proof-grid" aria-label="Brother in Need project evidence">
-                                <div class="proof-item"><span>Problem</span><strong>Most online support spaces rely on public feeds, engagement algorithms, or permanent chat logs that discourage honest conversation.</strong></div>
-                                <div class="proof-item"><span>Role</span><strong>Designed and built the web and Android peer-conversation experience, matching flow, safety policies, and accessibility controls.</strong></div>
-                                <div class="proof-item"><span>Stack</span><strong>Web client, Android app (Play Store review pending), encrypted WebSockets (WSS), and pseudonymous authentication.</strong></div>
-                                <div class="proof-item"><span>Proof</span><strong>Live web app at brotherinneed.masoodsultan.com with published privacy, safety, accessibility, and crisis-directory pages; Android Play Store approval pending.</strong></div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener" class="proj-link accent">Visit Web App →</a>
-                                <span class="proj-link">Android · Google Play Store approval pending</span>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <a href="https://brotherinneed.masoodsultan.com/" target="_blank" rel="noopener" class="site-preview">
-                                <img src="assets/previews/brotherinneed.jpg" alt="Brother in Need live web app — quiet pseudonymous peer conversations" loading="lazy" width="1200" height="750">
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- KP-Trainer -->
-                <article class="project-card" id="project-kptrainer">
+                <!-- Arbeit.fit -->
+                <article class="project-card" id="project-jobhunter">
                     <div class="project-header">
                         <span class="project-num">04</span>
                         <div class="project-tags">
-                            <span>Vanilla JS</span><span>Open Education</span><span>Privacy-First</span><span>GDPR Opt-In</span><span>OpenRouter AI</span>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-info">
-                            <h2><a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener">KP-Trainer</a></h2>
-                            <p>A free, ad-free, <strong>privacy-first web trainer for Germany's medical licensing exam</strong> (<em>Kenntnisprüfung</em>, § 37 ÄApprO). Ships as <strong>672 KB of raw HTML, CSS, and vanilla JavaScript</strong> with no required account, no paywall, zero analytics, and a strict Content Security Policy. Packs <strong>200 clinical vignette MCQs</strong> across 7 subjects, <strong>30 oral exam modules</strong> (24 patient cases and 6 mixed rounds totaling 240 examiner questions and 1,117 checklist items), <strong>66 searchable notes</strong>, and up to <strong>258 SM-2-style flashcards</strong>, linked to 221 guideline and statute references. All exam content is AI-generated, not physician-reviewed, and strictly for study rather than patient care.</p>
-                            <div class="feature-list">
-                                <div class="feature"><strong>Exam-Faithful Practice</strong><span>10 disjoint 20-question mock exams (90 s/Q), 20-min history and 30-min report timers, plus self-gradeable oral checklists</span></div>
-                                <div class="feature"><strong>Local-First Privacy</strong><span>Progress stays in localStorage with schema-validated JSON backup; optional Google sync reads only the opaque account ID</span></div>
-                                <div class="feature"><strong>Opt-In Dual-Model AI</strong><span>Separate GDPR consent gates DeepSeek + Mistral written review (no user ID or IP sent) and RAM-only ElevenLabs voice transcription</span></div>
-                            </div>
-                            <div class="project-proof-grid" aria-label="KP-Trainer project evidence">
-                                <div class="proof-item"><span>Problem</span><strong>The real Kenntnisprüfung is oral-practical, yet affordable prep tools are mostly flashcard dumps or closed commercial courses.</strong></div>
-                                <div class="proof-item"><span>Role</span><strong>Built the zero-framework client app, structured exam curriculum, local-first sync engine, GDPR consent gates, and dual-model AI review pipeline.</strong></div>
-                                <div class="proof-item"><span>Stack</span><strong>Vanilla HTML, CSS, and JS (672 KB raw), localStorage, strict CSP, OpenRouter (DeepSeek, Mistral, ElevenLabs), and MediaRecorder.</strong></div>
-                                <div class="proof-item"><span>Proof</span><strong>Live free web app at kp.masoodsultan.com, accompanied by a full architecture write-up and public LinkedIn launch notes.</strong></div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener" class="proj-link accent">Open KP-Trainer →</a>
-                                <a href="https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep" target="_blank" rel="noopener" class="proj-link">Read Technical Write-Up →</a>
-                                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/" target="_blank" rel="noopener" class="proj-link">LinkedIn Post →</a>
-                            </div>
-                        </div>
-                        <div class="project-visual">
-                            <a href="https://kp.masoodsultan.com/" target="_blank" rel="noopener" class="site-preview">
-                                <img src="assets/previews/kptrainer.jpg?v=20261226-2" alt="KP-Trainer live web app: free trainer for Germany's Kenntnisprüfung" loading="lazy" width="1200" height="750">
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- TerraMind Core -->
-                <article class="project-card" id="project-terramind">
-                    <div class="project-header">
-                        <span class="project-num">05</span>
-                        <div class="project-tags">
-                            <span>TypeScript</span><span>Node.js</span><span>Express</span><span>SSE</span>
+                            <span>Python</span><span>Appwrite</span><span>Managed AI</span><span>Privacy</span><span>Job Search</span><span>Arbeit.fit</span>
                         </div>
                     </div>
                     <div class="project-body reverse">
                         <div class="project-info">
-                            <h2><a href="https://github.com/masood1996-geo/terramind-core" target="_blank" rel="noopener">TerraMind Core</a></h2>
-                            <p>A real-time global disaster intelligence platform entirely powered by <strong>open government APIs</strong>. Dynamically aggregates data from USGS Earthquakes, NASA EONET Wildfires, NOAA Weather Alerts, and NASA FIRMS Satellite Fire Detection into a unified stream. Features a built-in <strong>GeoScience AI Assistant</strong>.</p>
+                            <h2><a href="https://www.arbeit.fit" target="_blank" rel="noopener">Arbeit.fit</a></h2>
+                            <p>A live, privacy-conscious <strong>evidence-based job matching platform</strong>. Candidates add a CV, resume, or selected public professional pages; the system keeps source provenance separate, masks personal data before managed AI, builds a reusable profile, and searches a country-aware set of public vacancy sources. Matches are ranked with exact source links rather than opaque recommendations.</p>
                             <div class="feature-list">
-                                <div class="feature"><strong>4 Gov APIs Unified</strong><span>Multi-source normalizer pipeline</span></div>
-                                <div class="feature"><strong>Server-Sent Events</strong><span>Real-time push without polling</span></div>
-                                <div class="feature"><strong>Interactive Dashboard</strong><span>Live map markers + severity filters</span></div>
+                                <div class="feature"><strong>Privacy-Aware Profiles</strong><span>PDF, DOCX, text, and selected public sources with PII masking before managed AI</span></div>
+                                <div class="feature"><strong>Country-Aware Search</strong><span>Ten-destination plans combine authorized feeds, public career boards, and available partners</span></div>
+                                <div class="feature"><strong>Evidence-Bound Ranking</strong><span>Exact source links and explicit uncertainty keep every match auditable</span></div>
                             </div>
-                            <div class="project-proof-grid" aria-label="TerraMind Core project evidence">
-                                <div class="proof-item"><span>Problem</span><strong>Live hazard feeds are fragmented across agencies.</strong></div>
-                                <div class="proof-item"><span>Role</span><strong>Designed the API pipeline, normalizers, and dashboard flow.</strong></div>
-                                <div class="proof-item"><span>Stack</span><strong>Express API, SSE updates, USGS, NASA, and NOAA feeds.</strong></div>
-                                <div class="proof-item"><span>Proof</span><strong>Live dashboard and repository show the working system.</strong></div>
+                            <div class="project-proof-grid" aria-label="Arbeit.fit project evidence">
+                                <div class="proof-item"><span>Problem</span><strong>Manual job search is fragmented across boards with repetitive screening and zero explainability.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Designed profile synthesis, source isolation, search orchestration, ranking, authentication, and Appwrite delivery.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>Python, Appwrite Functions and Auth, SQLite, managed LLM integrations, HTML, CSS, and JavaScript.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>The production product and public documentation are live at Arbeit.fit; the source code is private.</strong></div>
                             </div>
                             <div class="project-links">
-                                <a href="https://github.com/masood1996-geo/terramind-core" target="_blank" rel="noopener" class="proj-link">View repository →</a>
-                                <a href="https://huggingface.co/spaces/masood1996/terramind-core" target="_blank" rel="noopener" class="proj-link accent">Live Dashboard →</a>
+                                <a href="https://www.arbeit.fit" target="_blank" rel="noopener" class="proj-link accent">Visit Arbeit.fit →</a>
                             </div>
                         </div>
                         <div class="project-visual">
-                            <a href="https://huggingface.co/spaces/masood1996/terramind-core" target="_blank" rel="noopener" class="site-preview">
-                                <img src="assets/previews/terramind.jpg" alt="TerraMind Core live dashboard — real-time hazard feed fusion" loading="lazy" width="1200" height="678">
+                            <a href="https://www.arbeit.fit" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/arbeitfit.jpg" alt="Arbeit.fit live website — evidence-based job matching" loading="lazy" width="1200" height="750">
                             </a>
                             <details class="terminal-collapse">
                                 <summary class="terminal-toggle">View Terminal Output</summary>
-                                <div class="terminal-window" role="img" aria-label="Terminal output showing TerraMind API booting on port 4100, normalizing hazard feeds from USGS, NASA FIRMS, and broadcasting 22 active events via server-sent events">
-                                    <div class="terminal-bar"><span class="td red"></span><span class="td yellow"></span><span class="td green"></span><span class="term-title">terramind-core</span></div>
+                                <div class="terminal-window" role="img" aria-label="Terminal-style visualization of Arbeit.fit isolating profile evidence, masking personal data, preparing a country-aware search plan, and returning source-linked matches">
+                                    <div class="terminal-bar"><span class="td red"></span><span class="td yellow"></span><span class="td green"></span><span class="term-title">arbeit.fit workflow</span></div>
                                     <div class="terminal-body">
-                                        <div class="tl"><span class="tp">$</span> <span class="tc">npm start</span></div>
-                                        <div class="tl dim"><span class="ti">[server]</span> TerraMind API Engine booting on port 4100</div>
-                                        <div class="tl accent"><span class="ti">[pipeline]</span> Normalizing multi-source hazard feeds...</div>
-                                        <div class="tl dim"><span class="ti">[usgs]</span> Extracted 8 seismic anomalies</div>
-                                        <div class="tl dim"><span class="ti">[nasa-firms]</span> Scanning VIIRS 375m fire detections</div>
-                                        <div class="tl accent"><span class="ti">[sse]</span> Broadcasting delta update to connected clients →</div>
-                                        <div class="tl"><span class="ti">[status]</span> 22 active events cached. Next sweep in 120s.</div>
+                                        <div class="tl"><span class="tp">$</span> <span class="tc">arbeit.fit / profile</span></div>
+                                        <div class="tl dim"><span class="ti">[source]</span> CV and public-profile evidence isolated by provenance</div>
+                                        <div class="tl dim"><span class="ti">[privacy]</span> Personal identifiers masked before managed AI</div>
+                                        <div class="tl accent"><span class="ti">[profile]</span> Reusable professional profile synthesized</div>
+                                        <div class="tl dim"><span class="ti">[plan]</span> Country-aware search prepared across ten destinations</div>
+                                        <div class="tl accent"><span class="ti">[rank]</span> Matches returned with exact source links</div>
+                                        <div class="tl"><span class="ti">[status]</span> Search saved to the verified account</div>
                                         <div class="tl"><span class="tp">$</span> <span class="cursor-block">█</span></div>
                                     </div>
                                 </div>
@@ -473,7 +421,7 @@
                 <!-- AI Scraper Prime -->
                 <article class="project-card" id="project-aiscraper">
                     <div class="project-header">
-                        <span class="project-num">06</span>
+                        <span class="project-num">05</span>
                         <div class="project-tags">
                             <span>Python</span><span>Structured Data</span><span>Bounded Recovery</span><span>SQLite</span><span>MIT License</span>
                         </div>
@@ -524,7 +472,7 @@
                 <!-- OpenHouse Bot Prime -->
                 <article class="project-card" id="project-openhouse">
                     <div class="project-header">
-                        <span class="project-num">07</span>
+                        <span class="project-num">06</span>
                         <div class="project-tags">
                             <span>Python</span><span>Berlin</span><span>Crawling</span><span>SQLite</span><span>Notifications</span><span>AGPL-3.0</span>
                         </div>
@@ -576,7 +524,7 @@
                 <!-- KIEA Diagnostic Engine -->
                 <article class="project-card" id="project-kiea">
                     <div class="project-header">
-                        <span class="project-num">08</span>
+                        <span class="project-num">07</span>
                         <div class="project-tags">
                             <span>TypeScript</span><span>React 19</span><span>Vite</span><span>SQLite</span><span>IndexedDB</span><span>MIT License</span>
                         </div>
@@ -605,6 +553,58 @@
                             <a href="https://github.com/masood1996-geo/kiea-diagnostic" target="_blank" rel="noopener" class="site-preview">
                                 <img src="assets/thesis_fig_p53_1.jpeg" alt="KIEA Conditional Enabling Framework weakest-link logic diagram" loading="lazy" width="1200" height="675">
                             </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TerraMind Core -->
+                <article class="project-card" id="project-terramind">
+                    <div class="project-header">
+                        <span class="project-num">08</span>
+                        <div class="project-tags">
+                            <span>TypeScript</span><span>Node.js</span><span>Express</span><span>SSE</span>
+                        </div>
+                    </div>
+                    <div class="project-body reverse">
+                        <div class="project-info">
+                            <h2><a href="https://github.com/masood1996-geo/terramind-core" target="_blank" rel="noopener">TerraMind Core</a></h2>
+                            <p>A real-time global disaster intelligence platform entirely powered by <strong>open government APIs</strong>. Dynamically aggregates data from USGS Earthquakes, NASA EONET Wildfires, NOAA Weather Alerts, and NASA FIRMS Satellite Fire Detection into a unified stream. Features a built-in <strong>GeoScience AI Assistant</strong>.</p>
+                            <div class="feature-list">
+                                <div class="feature"><strong>4 Gov APIs Unified</strong><span>Multi-source normalizer pipeline</span></div>
+                                <div class="feature"><strong>Server-Sent Events</strong><span>Real-time push without polling</span></div>
+                                <div class="feature"><strong>Interactive Dashboard</strong><span>Live map markers + severity filters</span></div>
+                            </div>
+                            <div class="project-proof-grid" aria-label="TerraMind Core project evidence">
+                                <div class="proof-item"><span>Problem</span><strong>Live hazard feeds are fragmented across agencies.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Designed the API pipeline, normalizers, and dashboard flow.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>Express API, SSE updates, USGS, NASA, and NOAA feeds.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>Live dashboard and repository show the working system.</strong></div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/masood1996-geo/terramind-core" target="_blank" rel="noopener" class="proj-link">View repository →</a>
+                                <a href="https://huggingface.co/spaces/masood1996/terramind-core" target="_blank" rel="noopener" class="proj-link accent">Live Dashboard →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <a href="https://huggingface.co/spaces/masood1996/terramind-core" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/terramind.jpg" alt="TerraMind Core live dashboard — real-time hazard feed fusion" loading="lazy" width="1200" height="678">
+                            </a>
+                            <details class="terminal-collapse">
+                                <summary class="terminal-toggle">View Terminal Output</summary>
+                                <div class="terminal-window" role="img" aria-label="Terminal output showing TerraMind API booting on port 4100, normalizing hazard feeds from USGS, NASA FIRMS, and broadcasting 22 active events via server-sent events">
+                                    <div class="terminal-bar"><span class="td red"></span><span class="td yellow"></span><span class="td green"></span><span class="term-title">terramind-core</span></div>
+                                    <div class="terminal-body">
+                                        <div class="tl"><span class="tp">$</span> <span class="tc">npm start</span></div>
+                                        <div class="tl dim"><span class="ti">[server]</span> TerraMind API Engine booting on port 4100</div>
+                                        <div class="tl accent"><span class="ti">[pipeline]</span> Normalizing multi-source hazard feeds...</div>
+                                        <div class="tl dim"><span class="ti">[usgs]</span> Extracted 8 seismic anomalies</div>
+                                        <div class="tl dim"><span class="ti">[nasa-firms]</span> Scanning VIIRS 375m fire detections</div>
+                                        <div class="tl accent"><span class="ti">[sse]</span> Broadcasting delta update to connected clients →</div>
+                                        <div class="tl"><span class="ti">[status]</span> 22 active events cached. Next sweep in 120s.</div>
+                                        <div class="tl"><span class="tp">$</span> <span class="cursor-block">█</span></div>
+                                    </div>
+                                </div>
+                            </details>
                         </div>
                     </div>
                 </article>
@@ -822,7 +822,7 @@
 
                 <div class="media-section">
                     <h3 class="media-section-title">Documents</h3>
-                    <a href="assets/masoodsultancv.pdf?v=20261226-1" target="_blank" class="media-download-row">
+                    <a href="assets/masoodsultancv.pdf?v=20261226-2" target="_blank" class="media-download-row">
                         <span class="media-download-icon">📄</span>
                         <div class="media-download-info">
                             <strong>Academic CV</strong>
@@ -873,7 +873,7 @@
                             <span class="signal-pulse"></span>
                             <span>Open to research positions</span>
                         </div>
-                        <a href="assets/masoodsultancv.pdf?v=20261226-1" target="_blank" class="btn-cv">Download Academic CV →</a>
+                        <a href="assets/masoodsultancv.pdf?v=20261226-2" target="_blank" class="btn-cv">Download Academic CV →</a>
                     </div>
                     <div class="contact-action-row">
                         <a href="#contact" class="btn-primary" data-email-link data-email-subject="Research collaboration inquiry">Email about research roles</a>
@@ -922,7 +922,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-    <script src="script.js?v=20261226-3"></script>
+    <script src="script.js?v=20261226-4"></script>
 
     <!-- Screen reader live region for page announcements -->
     <div id="a11y-announce" class="sr-only" aria-live="assertive" aria-atomic="true"></div>

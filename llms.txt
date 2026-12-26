@@ -7,12 +7,13 @@ This portfolio presents selected projects, publications, research, and consultin
 ## Key Pages
 
 - [Portfolio home](https://masoodsultan.com/): projects, publications, academic CV, and contact
-- [OmniWatch](https://omniwatch.masoodsultan.com/): provenance-tracked OSINT and situational awareness dashboard built with Rust (Axum, Tokio, SQLite), Next.js 16, and MapLibre GL ([GitHub](https://github.com/masood1996-geo/OmniWatch))
-- [Brother in Need](https://brotherinneed.masoodsultan.com/): quiet, pseudonymous 1-to-1 peer conversation platform (web live; Android Play Store approval pending)
 - [KP-Trainer](https://kp.masoodsultan.com/): free, ad-free, privacy-first trainer for Germany's medical licensing exam (Kenntnisprüfung, § 37 ÄApprO) with opt-in dual-model AI review ([technical write-up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep))
-- [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic): open-source MIT evidence-first water governance assessment tool operationalizing the MSc thesis KIEA framework
+- [Brother in Need](https://brotherinneed.masoodsultan.com/): quiet, pseudonymous 1-to-1 peer conversation platform (web live; Android Play Store approval pending)
+- [OmniWatch](https://omniwatch.masoodsultan.com/): provenance-tracked OSINT and situational awareness dashboard built with Rust (Axum, Tokio, SQLite), Next.js 16, and MapLibre GL ([GitHub](https://github.com/masood1996-geo/OmniWatch))
+- [Arbeit.fit](https://www.arbeit.fit): live privacy-conscious evidence-based job matching platform
 - [AI Scraper Prime](https://github.com/masood1996-geo/ai-scraper-prime): open-source MIT audited schema-shaped extraction pipeline with bounded recovery and domain strategy memory
 - [OpenHouse Bot Prime](https://github.com/masood1996-geo/openhouse-bot-prime): open-source AGPL-3.0 audited Berlin property-listing workflow covering 139 cataloged sources
+- [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic): open-source MIT evidence-first water governance assessment tool operationalizing the MSc thesis KIEA framework
 - [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core): real-time disaster intelligence fusing 6 open hazard APIs
 - [Blog](https://blog.masoodsultan.com/): research briefs and analysis on AI, geoscience, GIS, and computing
 - [Maven Webcraft](https://mavenwebcraft.com/): web design and AI-search studio for small businesses

@@ -37,14 +37,14 @@ mail:       info@masoodsultan.com
 
 I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into reliable automated data and web systems.
 
-- **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
-- **Built [OmniWatch](https://omniwatch.masoodsultan.com/)** ([GitHub](https://github.com/masood1996-geo/OmniWatch)): Live provenance-tracked OSINT dashboard (Rust v3.0.0 Axum/Tokio/SQLite + Next.js 16 + MapLibre GL) across 49 adapters and 39 map layers.
-- **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
 - **Built [KP-Trainer](https://kp.masoodsultan.com/)**: Free, ad-free, privacy-first web app for Germany's medical licensing exam (*Kenntnisprüfung*, § 37 ÄApprO) packed into 672 KB of vanilla JS with optional dual-model AI review ([write-up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/)).
-- **Built [TerraMind Core](https://github.com/masood1996-geo/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
-- **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: AI apartment hunting bot scraping 50+ portals with 24/7 Telegram alerts.
-- **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: AI-assisted web scraper with failure recovery and domain memory with Open WebUI integration.
-- **Developed the KIEA Framework**: Adaptive water governance diagnostic framework & engine for climate change adaptation.
+- **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
+- **Built [OmniWatch](https://omniwatch.masoodsultan.com/)** ([GitHub](https://github.com/masood1996-geo/OmniWatch)): Live provenance-tracked OSINT dashboard (Rust v3.0.0 Axum/Tokio/SQLite + Next.js 16 + MapLibre GL) across 49 adapters and 39 map layers.
+- **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
+- **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: Audited schema-shaped extraction pipeline with bounded recovery and domain strategy memory.
+- **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: Audited Berlin property-listing workflow cataloging 139 sources with SQLite deduplication.
+- **Developed the [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic)**: Adaptive water governance diagnostic framework & engine for climate change adaptation.
+- **Built [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
 - Founder & Lead Engineer at **[Maven Webcraft](https://mavenwebcraft.com)** (Agency digital solutions).
 - **MSc** in Global Change Geography from **Humboldt University of Berlin** (Grade 2.14, 2026).
 - **BSc** in Geophysics from **Bahria University Karachi** (CGPA 3.55/4.00).
@@ -53,18 +53,11 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 
 ## Flagship Projects
 
-### [Arbeit.fit: Find work that fits](https://www.arbeit.fit) | `ai-job-hunter` (private repository)
-> **Private AI-Assisted CV Analysis & Evidence-Bound Job Matching Platform**
-> - **Privacy-First Parsing**: Local SHA-256 digest calculation and automatic PII masking (names, emails, phone numbers, addresses replaced prior to LLM processing).
-> - **Evidence-Bound Matching**: Provider-agnostic LLM routing (OpenRouter & any OpenAI-compatible API) scores candidate suitability strictly against verified profile facts.
-> - **Multi-Source Discovery**: Integrated with `ai-scraper` to search 50+ company portals and job boards automatically.
-> - **Open WebUI Ready**: Exposes full CLI and native Open WebUI tool extensions (`open_webui_tool.py`) for custom AI agent integration.
-
-### [OmniWatch](https://omniwatch.masoodsultan.com/) | [GitHub](https://github.com/masood1996-geo/OmniWatch) | Live Dashboard
-> **Provenance-Tracked OSINT & Situational Awareness Platform (v3.0.0)**
-> - **Rust v3.0.0 Engine**: Static Rust (`Axum`, `Tokio`, `SQLite`) backend with concurrent sweeps, monotonic SSE replay ring, scoped hashed API keys, rate limits, retry-backed alerting (webhook/Telegram/SMTP), OpenAPI 3.1, and 71 Rust tests (54 unit, 17 API).
-> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamp basis, source URL, and confidence score with no fabricated data.
-> - **Multi-Domain Coverage**: 49 source adapters across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
+### [KP-Trainer](https://kp.masoodsultan.com/) | Live Web App · [Write-Up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/)
+> **Free, Ad-Free, Privacy-First Trainer for Germany's *Kenntnisprüfung* (§ 37 ÄApprO)**
+> - **Zero-Framework Curriculum**: 200 clinical vignette MCQs across 7 subjects (10 disjoint 20-question mock exams), 24 full patient oral cases, 6 mixed examiner rounds (240 questions, 1,117 checklist items), 66 searchable notes, up to 258 SM-2-style spaced-repetition flashcards, and 221 guideline and statute references in 672 KB of raw HTML, CSS, and vanilla JS.
+> - **Local-First & Opt-In AI**: Zero ads, zero analytics, and a strict CSP; progress stays in `localStorage` with JSON backup. Optional Google sync requests only the opaque account ID (no name or email). Under separate GDPR consent, written AI feedback pairs DeepSeek (US OpenRouter hosts) with Mistral (France) without forwarding user ID or IP, and spoken answers buffer in server RAM only for ElevenLabs transcription.
+> - **Honest Boundaries**: All exam content is AI-generated, not reviewed by licensed physicians, and strictly for study rather than patient care.
 
 ### [Brother in Need](https://brotherinneed.masoodsultan.com/) | Web Live · Android Play Store Approval Pending
 > **Quiet, Pseudonymous 1-to-1 Peer Conversation Platform (Adults 18+)**
@@ -72,30 +65,36 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 > - **Intent-Based Pairing**: Enter topic rooms in Town Square and choose `talk`, `listen`, or `mutual` intent to match with someone looking for the same conversation type.
 > - **Safety, Access & Care**: One-click reporting, instant blocking, self-service account deletion, built-in accessibility controls, and a region-filtered crisis directory. Web app is live; Android app is pending Google Play Store approval.
 
-### [KP-Trainer](https://kp.masoodsultan.com/) | Live Web App · [Write-Up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/)
-> **Free, Ad-Free, Privacy-First Trainer for Germany's *Kenntnisprüfung* (§ 37 ÄApprO)**
-> - **Zero-Framework Curriculum**: 200 clinical vignette MCQs across 7 subjects (10 disjoint 20-question mock exams), 24 full patient oral cases, 6 mixed examiner rounds (240 questions, 1,117 checklist items), 66 searchable notes, up to 258 SM-2-style spaced-repetition flashcards, and 221 guideline and statute references in 672 KB of raw HTML, CSS, and vanilla JS.
-> - **Local-First & Opt-In AI**: Zero ads, zero analytics, and a strict CSP; progress stays in `localStorage` with JSON backup. Optional Google sync requests only the opaque account ID (no name or email). Under separate GDPR consent, written AI feedback pairs DeepSeek (US OpenRouter hosts) with Mistral (France) without forwarding user ID or IP, and spoken answers buffer in server RAM only for ElevenLabs transcription.
-> - **Honest Boundaries**: All exam content is AI-generated, not reviewed by licensed physicians, and strictly for study rather than patient care.
+### [OmniWatch](https://omniwatch.masoodsultan.com/) | [GitHub](https://github.com/masood1996-geo/OmniWatch) | Live Dashboard
+> **Provenance-Tracked OSINT & Situational Awareness Platform (v3.0.0)**
+> - **Rust v3.0.0 Engine**: Static Rust (`Axum`, `Tokio`, `SQLite`) backend with concurrent sweeps, monotonic SSE replay ring, scoped hashed API keys, rate limits, retry-backed alerting (webhook/Telegram/SMTP), OpenAPI 3.1, and 71 Rust tests (54 unit, 17 API).
+> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamp basis, source URL, and confidence score with no fabricated data.
+> - **Multi-Domain Coverage**: 49 source adapters across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
 
-### [TerraMind Core](https://github.com/masood1996-geo/terramind-core) | [Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
+### [Arbeit.fit: Find work that fits](https://www.arbeit.fit) | `ai-job-hunter` (private repository)
+> **Private AI-Assisted CV Analysis & Evidence-Bound Job Matching Platform**
+> - **Privacy-First Parsing**: Local SHA-256 digest calculation and automatic PII masking (names, emails, phone numbers, addresses replaced prior to LLM processing).
+> - **Evidence-Bound Matching**: Provider-agnostic LLM routing (OpenRouter & any OpenAI-compatible API) scores candidate suitability strictly against verified profile facts.
+> - **Multi-Source Discovery**: Integrated with `ai-scraper` to search 50+ company portals and job boards automatically.
+> - **Open WebUI Ready**: Exposes full CLI and native Open WebUI tool extensions (`open_webui_tool.py`) for custom AI agent integration.
+
+### [AI Scraper Prime](https://github.com/masood1996-geo/ai-scraper-prime) | MIT
+> **Audited Schema-Shaped Extraction Pipeline (v2.0)**
+> - Headless Chrome + raw-HTML LLM extraction pipeline with typed failures, bounded recovery, and a 6-component quality proxy.
+> - Features reversible domain-and-schema-scoped SQLite strategy memory where prompt refinements require measured improvement.
+
+### [OpenHouse Bot Prime](https://github.com/masood1996-geo/openhouse-bot-prime) | AGPL-3.0
+> **Audited Berlin Property-Listing Workflow**
+> - Catalogs 139 Berlin sources (86 priority scope, 81 crawlable URLs) with SQLite deduplication, typed failures, scoped circuit breakers, bounded recovery, and offline CI gates.
+
+### [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic) | MIT
+> **Evidence-First Diagnostic Engine for Climate Adaptation & Water Governance**
+> - Operationalizes the Conditional Enabling Framework (KIEA: Knowledge, Institutional, Equity, Adaptive performance) developed in Master's research at Humboldt University of Berlin.
+
+### [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core) | [Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
 > **Real-Time Global Disaster & Risk Intelligence Platform**
 > - Fuses **USGS Earthquakes**, **NASA EONET Wildfires**, **NOAA Weather Alerts**, **NASA FIRMS Satellite Fire Detection**, **GDACS Alerts**, and **GlobalBuildingAtlas** exposure into a single unified Express/TypeScript API and interactive map dashboard.
 > - Features an embedded AI-powered GeoScience assistant for automated natural disaster hazard analysis.
-
-### [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime) | [Live Demo](https://huggingface.co/spaces/masood1996/openhouse-bot)
-> **AI-Powered Global Apartment Hunter with Telegram Integration**
-> - Scrapes over 50 real estate platforms globally, filters apartment listings using customizable LLM criteria, and delivers real-time Telegram alerts 24/7.
-> - Authenticated Telegram bot handler with automated deduplication and budget/location validation.
-
-### [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)
-> **AI-Assisted Web Scraper with Failure Recovery**
-> - Headless Chrome + LLM extraction pipeline with structured retry and failure-recovery routines.
-> - Features a 7-step command safety validation pipeline, domain-scoped prompt refinement, and Open WebUI GUI tool bindings.
-
-### [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic)
-> **Evidence-First Diagnostic Engine for Climate Adaptation & Water Governance**
-> - Operationalizes the Conditional Enabling Framework (KIEA: Knowledge, Institutional, Equity, Adaptive performance) developed in Master's research at Humboldt University of Berlin.
 
 ### [Maven Webcraft Agency](https://mavenwebcraft.com)
 > **Modern Web Development & Agency Digital Platform**

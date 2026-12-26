@@ -256,7 +256,7 @@
         },
         projects: {
             title: 'Projects - Masood Sultan',
-            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, KP-Trainer, TerraMind Core, AI Scraper Prime, OpenHouse Bot Prime, and KIEA Diagnostic Engine.'
+            description: 'Selected work (newest first): KP-Trainer, Brother in Need, OmniWatch, Arbeit.fit, AI Scraper Prime, OpenHouse Bot Prime, KIEA Diagnostic Engine, and TerraMind Core.'
         },
         web: {
             title: 'Web Projects - Masood Sultan',
