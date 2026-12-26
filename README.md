@@ -44,7 +44,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 - **Built [AI Scraper](https://github.com/masood1996-geo/ai-scraper-prime)**: Audited schema-shaped extraction pipeline with bounded recovery and domain strategy memory.
 - **Built [OpenHouse Bot](https://github.com/masood1996-geo/openhouse-bot-prime)**: Audited Berlin property-listing workflow cataloging 139 sources with SQLite deduplication.
 - **Developed the [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic)**: Adaptive water governance diagnostic framework & engine for climate change adaptation.
-- **Built [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
+- **Built [TerraMind Core](https://terramind.masoodsultan.com/)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
 - Founder & Lead Engineer at **[Maven Webcraft](https://mavenwebcraft.com)** (Agency digital solutions).
 - **MSc** in Global Change Geography from **Humboldt University of Berlin** (Grade 2.14, 2026).
 - **BSc** in Geophysics from **Bahria University Karachi** (CGPA 3.55/4.00).
@@ -91,7 +91,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 > **Evidence-First Diagnostic Engine for Climate Adaptation & Water Governance**
 > - Operationalizes the Conditional Enabling Framework (KIEA: Knowledge, Institutional, Equity, Adaptive performance) developed in Master's research at Humboldt University of Berlin.
 
-### [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core) | [Live Demo](https://huggingface.co/spaces/masood1996/terramind-core)
+### [TerraMind Core](https://terramind.masoodsultan.com/) | [Live Demo](https://terramind.masoodsultan.com/)
 > **Real-Time Global Disaster & Risk Intelligence Platform**
 > - Fuses **USGS Earthquakes**, **NASA EONET Wildfires**, **NOAA Weather Alerts**, **NASA FIRMS Satellite Fire Detection**, **GDACS Alerts**, and **GlobalBuildingAtlas** exposure into a single unified Express/TypeScript API and interactive map dashboard.
 > - Features an embedded AI-powered GeoScience assistant for automated natural disaster hazard analysis.

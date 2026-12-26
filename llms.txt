@@ -14,7 +14,7 @@ This portfolio presents selected projects, publications, research, and consultin
 - [AI Scraper Prime](https://github.com/masood1996-geo/ai-scraper-prime): open-source MIT audited schema-shaped extraction pipeline with bounded recovery and domain strategy memory
 - [OpenHouse Bot Prime](https://github.com/masood1996-geo/openhouse-bot-prime): open-source AGPL-3.0 audited Berlin property-listing workflow covering 139 cataloged sources
 - [KIEA Diagnostic Engine](https://github.com/masood1996-geo/kiea-diagnostic): open-source MIT evidence-first water governance assessment tool operationalizing the MSc thesis KIEA framework
-- [TerraMind Core](https://huggingface.co/spaces/masood1996/terramind-core): real-time disaster intelligence fusing 6 open hazard APIs
+- [TerraMind Core](https://terramind.masoodsultan.com/): real-time disaster intelligence fusing 6 open hazard APIs
 - [Blog](https://blog.masoodsultan.com/): research briefs and analysis on AI, geoscience, GIS, and computing
 - [Maven Webcraft](https://mavenwebcraft.com/): web design and AI-search studio for small businesses
 
