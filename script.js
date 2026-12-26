@@ -256,7 +256,7 @@
         },
         projects: {
             title: 'Projects - Masood Sultan',
-            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, KP-Trainer, TerraMind Core, AI Scraper Prime, and OpenHouse Bot Prime: live web apps, provenance-tracked OSINT, and evidence-driven AI systems.'
+            description: 'Selected work: Arbeit.fit, OmniWatch, Brother in Need, KP-Trainer, TerraMind Core, AI Scraper Prime, OpenHouse Bot Prime, and KIEA Diagnostic Engine.'
         },
         web: {
             title: 'Web Projects - Masood Sultan',
@@ -324,7 +324,7 @@
                 "issn": "0926-9851"
             },
             "publisher": {"@type": "Organization", "name": "Elsevier"},
-            "volumeNumber": "179",
+            "volumeNumber": "180",
             "pagination": "104114",
             "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1016/j.jappgeo.2020.104114"},
             "url": "https://doi.org/10.1016/j.jappgeo.2020.104114"

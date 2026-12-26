@@ -207,7 +207,7 @@
                     <div class="stack-grid">
                         <div class="stack-col">
                             <h3>Languages &amp; Frameworks</h3>
-                            <ul><li>Python 3.10+</li><li>TypeScript / JavaScript</li><li>React / Next.js</li><li>Node.js / Express</li><li>HTML5 / CSS3 / Tailwind CSS</li><li>R / RStudio</li></ul>
+                            <ul><li>Python 3.10+</li><li>Rust (Axum, Tokio)</li><li>TypeScript / JavaScript</li><li>React / Next.js</li><li>Node.js / Express / Flask</li><li>HTML5 / CSS3 / Tailwind CSS</li><li>R / RStudio</li></ul>
                         </div>
                         <div class="stack-col">
                             <h3>AI &amp; Automation</h3>
@@ -298,26 +298,27 @@
                     <div class="project-header">
                         <span class="project-num">02</span>
                         <div class="project-tags">
-                            <span>TypeScript</span><span>Next.js</span><span>OSINT</span><span>MapLibre GL</span><span>Provenance</span>
+                            <span>Rust</span><span>Axum</span><span>Next.js 16</span><span>OSINT</span><span>MapLibre GL</span><span>SQLite</span><span>AGPL-3.0</span>
                         </div>
                     </div>
                     <div class="project-body">
                         <div class="project-info">
                             <h2><a href="https://omniwatch.masoodsultan.com/" target="_blank" rel="noopener">OmniWatch</a></h2>
-                            <p>A live <strong>provenance-tracked OSINT &amp; situational awareness platform</strong> that labels every signal with its provider, license, fetch class, and confidence score, with <strong>no fabricated data</strong>. Brings together <strong>49 configured sources</strong> across <strong>39 toggleable MapLibre GL layers</strong> spanning earthquakes, wildfires, severe weather, military ADS-B aircraft, AIS maritime vessels, satellites, cyber threats, internet outages, markets, sanctions, health alerts, and news feeds.</p>
+                            <p>A live <strong>provenance-tracked OSINT &amp; situational awareness platform</strong> that labels every signal with its provider, license, fetch class, and confidence score, with <strong>no fabricated data</strong>. Powered by a static <strong>Rust (Axum, Tokio, SQLite) v3.0.0</strong> backend and a <strong>Next.js 16 + MapLibre GL</strong> dashboard bringing together <strong>49 source adapters</strong> across <strong>39 toggleable map layers</strong> spanning earthquakes, wildfires, severe weather, military ADS-B aircraft, AIS maritime vessels, satellites, cyber threats, internet outages, markets, sanctions, health alerts, and news feeds.</p>
                             <div class="feature-list">
-                                <div class="feature"><strong>Provenance-First Feed</strong><span>Every event exposes provider, license, attribution, fetch class, timestamps, source URL, and confidence</span></div>
-                                <div class="feature"><strong>39 Layers &amp; 5 Visual Modes</strong><span>Toggleable MapLibre GL map with STD, SAT, FLIR, NVG, and CRT views plus live SSE updates</span></div>
-                                <div class="feature"><strong>Filtering &amp; AI Terminal</strong><span>Default LIVE/DELAYED ONLY filter, severity/window/source controls, LOCATE search, and J.A.R.V.I.S queries</span></div>
+                                <div class="feature"><strong>Rust v3.0.0 Engine</strong><span>Concurrent sweeps, monotonic SSE replay ring, hashed scoped API keys, retry-backed alerts, and 71 Rust tests</span></div>
+                                <div class="feature"><strong>Provenance-First Feed</strong><span>Every event exposes provider, license, attribution, fetch class, timestamp basis, source URL, and confidence</span></div>
+                                <div class="feature"><strong>39 Layers &amp; 5 Visual Modes</strong><span>MapLibre GL views (STD, SAT, FLIR, NVG, CRT), OpenAPI 3.1 spec, LOCATE search, and J.A.R.V.I.S queries</span></div>
                             </div>
                             <div class="project-proof-grid" aria-label="OmniWatch project evidence">
                                 <div class="proof-item"><span>Problem</span><strong>Open intelligence and hazard dashboards often hide missing feeds or blend stale, static, and live data without attribution.</strong></div>
-                                <div class="proof-item"><span>Role</span><strong>Built the multi-source ingestion dashboard, provenance disclosure model, MapLibre layer controls, and live query workflow.</strong></div>
-                                <div class="proof-item"><span>Stack</span><strong>TypeScript, Next.js, MapLibre GL, Server-Sent Events (SSE), and open OSINT/hazard feeds.</strong></div>
-                                <div class="proof-item"><span>Proof</span><strong>Live dashboard at omniwatch.masoodsultan.com showing sweep telemetry, per-provider status, and explicit disclosure of unconfigured or failing feeds.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Built the Rust ingestion backend, provenance disclosure model, alerting pipeline, MapLibre layer controls, and live query workflow.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>Rust (Axum, Tokio, SQLite), Next.js 16, TypeScript, MapLibre GL, SSE, OpenAPI 3.1, and Docker.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>Live dashboard at omniwatch.masoodsultan.com and public AGPL-3.0 repo with 71 Rust tests (54 unit, 17 API) and explicit feed disclosures.</strong></div>
                             </div>
                             <div class="project-links">
                                 <a href="https://omniwatch.masoodsultan.com/" target="_blank" rel="noopener" class="proj-link accent">Open OmniWatch →</a>
+                                <a href="https://github.com/masood1996-geo/OmniWatch" target="_blank" rel="noopener" class="proj-link">View repository →</a>
                             </div>
                         </div>
                         <div class="project-visual">
@@ -497,6 +498,9 @@
                             </div>
                         </div>
                         <div class="project-visual">
+                            <a href="https://github.com/masood1996-geo/ai-scraper-prime" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/ai-scraper-prime.jpg" alt="AI Scraper Prime v2.0 extraction pipeline architecture" loading="lazy" width="1200" height="675">
+                            </a>
                             <details class="terminal-collapse">
                                 <summary class="terminal-toggle">View Terminal Output</summary>
                                 <div class="terminal-window" role="img" aria-label="Terminal-style visualization of AI Scraper Prime loading a domain strategy, fetching a rendered page, extracting schema-shaped data, reporting proxy uncertainty, and measuring a candidate refinement">
@@ -545,6 +549,9 @@
                             </div>
                         </div>
                         <div class="project-visual">
+                            <a href="https://github.com/masood1996-geo/openhouse-bot-prime" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/previews/openhouse-bot-prime.jpg" alt="OpenHouse Bot Prime Berlin property-listing workflow" loading="lazy" width="1200" height="675">
+                            </a>
                             <details class="terminal-collapse">
                                 <summary class="terminal-toggle">View Terminal Output</summary>
                                 <div class="terminal-window" role="img" aria-label="Terminal-style visualization of OpenHouse Bot Prime loading its Berlin priority scope, routing crawlers, applying filters and SQLite deduplication, and preparing configured notifications">
@@ -562,6 +569,42 @@
                                     </div>
                                 </div>
                             </details>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- KIEA Diagnostic Engine -->
+                <article class="project-card" id="project-kiea">
+                    <div class="project-header">
+                        <span class="project-num">08</span>
+                        <div class="project-tags">
+                            <span>TypeScript</span><span>React 19</span><span>Vite</span><span>SQLite</span><span>IndexedDB</span><span>MIT License</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-info">
+                            <h2><a href="https://github.com/masood1996-geo/kiea-diagnostic" target="_blank" rel="noopener">KIEA Diagnostic Engine</a></h2>
+                            <p>An open-source, <strong>evidence-first diagnostic engine for participatory water governance</strong> under climate stress. Operationalizes the Conditional Enabling Framework (KIEA: Knowledge, Institutional, Equity, and Adaptive performance) developed in my Master's thesis at Humboldt University of Berlin, prioritizing human judgment and auditable evidence trails over automated scoring.</p>
+                            <div class="feature-list">
+                                <div class="feature"><strong>Character-Locator Provenance</strong><span>Ingests PDF, TXT, CSV, and Markdown evidence with source locators and parser logs</span></div>
+                                <div class="feature"><strong>Human-Reviewed Scoring</strong><span>Transparent rule-based suggestions paired with disagreement flags, notes, and sign-off</span></div>
+                                <div class="feature"><strong>Auditable Exports</strong><span>Local IndexedDB persistence, optional Node.js/SQLite mirror, immutable audit logs, and MD/CSV/JSON exports</span></div>
+                            </div>
+                            <div class="project-proof-grid" aria-label="KIEA Diagnostic Engine project evidence">
+                                <div class="proof-item"><span>Problem</span><strong>Water governance evaluations often lack traceable links between field evidence, rubric scores, and reviewer disagreement.</strong></div>
+                                <div class="proof-item"><span>Role</span><strong>Developed the thesis framework, evidence extraction pipeline, scoring rubric workflow, audit log model, and report exporter.</strong></div>
+                                <div class="proof-item"><span>Stack</span><strong>TypeScript, React 19, Vite, IndexedDB, Node.js, SQLite, Vitest, and Docker.</strong></div>
+                                <div class="proof-item"><span>Proof</span><strong>Public MIT repository at github.com/masood1996-geo/kiea-diagnostic with Docker Hugging Face Space setup and thesis foundation.</strong></div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/masood1996-geo/kiea-diagnostic" target="_blank" rel="noopener" class="proj-link accent">View repository →</a>
+                                <a href="/research" class="proj-link">Read KIEA Thesis →</a>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <a href="https://github.com/masood1996-geo/kiea-diagnostic" target="_blank" rel="noopener" class="site-preview">
+                                <img src="assets/thesis_fig_p53_1.jpeg" alt="KIEA Conditional Enabling Framework weakest-link logic diagram" loading="lazy" width="1200" height="675">
+                            </a>
                         </div>
                     </div>
                 </article>
@@ -745,7 +788,7 @@
                     <h2><a href="https://www.sciencedirect.com/science/article/abs/pii/S0926985119308869" target="_blank" rel="noopener">A Case Study of 3D Geomodelling of Frontier Formation Second Wall Creek Sand, Teapot Dome, Wyoming, USA</a></h2>
                     <p><strong>Co-author</strong> · Khan, H.A., <strong>Sultan, M.</strong>, Khan, M.J., Alvarez, M.D., Mehdi, S.D. &amp; Javed, M.A.</p>
                     <p>An advanced 3D geomodelling workflow applied to the Teapot Dome anticline within the Powder River Basin - one of the largest producing basins in the United States, with 2.3 TCF gas and over 2.7 billion barrels of recoverable oil. Using integrated <strong>well log correlation, seismic interpretation, and stochastic property modelling</strong> in Schlumberger Petrel, the research demonstrates best practices in reservoir characterization for the Second Wall Creek Sand of the Frontier Formation.</p>
-                    <p class="pub-citation">Sultan, M. et al. (2020). <em>Journal of Applied Geophysics</em>, Vol. 179, 104114.</p>
+                    <p class="pub-citation">Sultan, M. et al. (2020). <em>Journal of Applied Geophysics</em>, Vol. 180, 104114 (September 2020).</p>
                     <div class="project-links">
                         <a href="https://doi.org/10.1016/j.jappgeo.2020.104114" target="_blank" rel="noopener" class="proj-link">DOI: 10.1016/j.jappgeo.2020.104114 →</a>
                         <a href="assets/Research_Paper_3D_Geomodelling.pdf" target="_blank" class="proj-link accent">Download Manuscript (PDF) →</a>
@@ -779,7 +822,7 @@
 
                 <div class="media-section">
                     <h3 class="media-section-title">Documents</h3>
-                    <a href="assets/masoodsultancv.pdf" target="_blank" class="media-download-row">
+                    <a href="assets/masoodsultancv.pdf?v=20261226-1" target="_blank" class="media-download-row">
                         <span class="media-download-icon">📄</span>
                         <div class="media-download-info">
                             <strong>Academic CV</strong>
@@ -830,7 +873,7 @@
                             <span class="signal-pulse"></span>
                             <span>Open to research positions</span>
                         </div>
-                        <a href="assets/masoodsultancv.pdf" target="_blank" class="btn-cv">Download Academic CV →</a>
+                        <a href="assets/masoodsultancv.pdf?v=20261226-1" target="_blank" class="btn-cv">Download Academic CV →</a>
                     </div>
                     <div class="contact-action-row">
                         <a href="#contact" class="btn-primary" data-email-link data-email-subject="Research collaboration inquiry">Email about research roles</a>
@@ -879,7 +922,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-    <script src="script.js?v=20261226-2"></script>
+    <script src="script.js?v=20261226-3"></script>
 
     <!-- Screen reader live region for page announcements -->
     <div id="a11y-announce" class="sr-only" aria-live="assertive" aria-atomic="true"></div>

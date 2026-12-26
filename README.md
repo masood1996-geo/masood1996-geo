@@ -38,7 +38,7 @@ mail:       info@masoodsultan.com
 I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth Sciences**, **LLM-driven Autonomous Agents**, **GeoSpatial Intelligence**, and **Full-Stack Engineering**. I specialize in turning complex, multi-source data streams and manual workflows into reliable automated data and web systems.
 
 - **Creator of [Arbeit.fit](https://www.arbeit.fit)** (`ai-job-hunter`, private repository): Private AI-assisted CV analysis & evidence-bound job matching engine.
-- **Built [OmniWatch](https://omniwatch.masoodsultan.com/)**: Live provenance-tracked OSINT & situational awareness dashboard labeling every signal with provider, license, fetch class, and confidence.
+- **Built [OmniWatch](https://omniwatch.masoodsultan.com/)** ([GitHub](https://github.com/masood1996-geo/OmniWatch)): Live provenance-tracked OSINT dashboard (Rust v3.0.0 Axum/Tokio/SQLite + Next.js 16 + MapLibre GL) across 49 adapters and 39 map layers.
 - **Built [Brother in Need](https://brotherinneed.masoodsultan.com/)**: Pseudonymous 1-to-1 peer conversation platform for adults 18+ (web live; Android app pending Google Play Store approval).
 - **Built [KP-Trainer](https://kp.masoodsultan.com/)**: Free, ad-free, privacy-first web app for Germany's medical licensing exam (*Kenntnisprüfung*, § 37 ÄApprO) packed into 672 KB of vanilla JS with optional dual-model AI review ([write-up](https://blog.masoodsultan.com/posts/kp-trainer-free-kenntnispruefung-prep) | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542358824985440256/)).
 - **Built [TerraMind Core](https://github.com/masood1996-geo/terramind-core)**: Real-time disaster intelligence fusing USGS, NASA EONET, NOAA, NASA FIRMS, GDACS & GlobalBuildingAtlas.
@@ -60,11 +60,11 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 > - **Multi-Source Discovery**: Integrated with `ai-scraper` to search 50+ company portals and job boards automatically.
 > - **Open WebUI Ready**: Exposes full CLI and native Open WebUI tool extensions (`open_webui_tool.py`) for custom AI agent integration.
 
-### [OmniWatch](https://omniwatch.masoodsultan.com/) | Live Dashboard
-> **Provenance-Tracked OSINT & Situational Awareness Platform**
-> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamps, source URL, and confidence score - with no fabricated data.
-> - **Multi-Domain Coverage**: 49 configured sources across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
-> - **Live Streaming & Transparency**: Real-time SSE updates, default `LIVE/DELAYED ONLY` filtering, severity/window/source filters, `LOCATE` signal search, critical alerts ticker, and a J.A.R.V.I.S AI Terminal - plus explicit disclosure when optional upstream feeds are unconfigured or failing.
+### [OmniWatch](https://omniwatch.masoodsultan.com/) | [GitHub](https://github.com/masood1996-geo/OmniWatch) | Live Dashboard
+> **Provenance-Tracked OSINT & Situational Awareness Platform (v3.0.0)**
+> - **Rust v3.0.0 Engine**: Static Rust (`Axum`, `Tokio`, `SQLite`) backend with concurrent sweeps, monotonic SSE replay ring, scoped hashed API keys, rate limits, retry-backed alerting (webhook/Telegram/SMTP), OpenAPI 3.1, and 71 Rust tests (54 unit, 17 API).
+> - **Provenance First**: Every signal is labeled with provider, license, attribution, fetch class (`LIVE` / `DELAYED`), timestamp basis, source URL, and confidence score with no fabricated data.
+> - **Multi-Domain Coverage**: 49 source adapters across 39 toggleable MapLibre GL layers (`STD`, `SAT`, `FLIR`, `NVG`, `CRT`) spanning seismic/wildfire/weather hazards, military ADS-B & AIS maritime tracks, satellites, cyber/outages, markets, sanctions, health alerts, and news feeds.
 
 ### [Brother in Need](https://brotherinneed.masoodsultan.com/) | Web Live · Android Play Store Approval Pending
 > **Quiet, Pseudonymous 1-to-1 Peer Conversation Platform (Adults 18+)**
@@ -127,6 +127,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
@@ -254,7 +255,7 @@ I'm a **Geoscientist and AI Developer** based in Berlin. My work fuses **Earth S
 | **BSc** | Geophysics | Bahria University Karachi  | 2014-2018 | CGPA: **3.55 / 4.00** *(Completed)* |
 
 ### Peer-Reviewed Research
-- **3D Geomodelling Case Study**: *A case study of 3D geomodelling of Frontier Formation Second Wall Creek Sand, Teapot Dome, Wyoming, USA*. Published in the **Journal of Applied Geophysics**. [DOI: 10.1016/j.jappgeo.2020.104114](https://doi.org/10.1016/j.jappgeo.2020.104114)
+- **3D Geomodelling Case Study**: *A case study of 3D geomodelling of Frontier Formation Second Wall Creek Sand, Teapot Dome, Wyoming, USA*. Published in the **Journal of Applied Geophysics**, Vol. 180, 104114 (September 2020). [DOI: 10.1016/j.jappgeo.2020.104114](https://doi.org/10.1016/j.jappgeo.2020.104114)
 - **Rebound Effect in Water Resources**: Water supply & demand dynamics in developed economies *(In Progress)*
 
 ### Master's Thesis: The KIEA Framework for Adaptive Water Governance
